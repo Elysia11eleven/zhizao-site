@@ -1,0 +1,27 @@
+原始视频来源与授权说明
+
+本包中的 poster-bioprint.jpg、poster-angiogenesis.jpg、poster-heart.jpg
+是为页面重新绘制的教学海报，不是原始视频的截帧，也不包含原始视频。
+
+原页面引用的 3 段视频：
+
+1. Heart attack animation
+   来源：U.S. National Heart, Lung, and Blood Institute (NHLBI)
+   授权：Public Domain
+   页面：https://commons.wikimedia.org/wiki/File:Heart_attack_animation.ogv
+
+2. Bioprinting three-dimensional cell-laden tissue constructs with controllable degradation
+   来源：Wu Z, Su X, Xu Y, et al. Scientific Reports
+   授权：CC BY 4.0
+   页面：https://commons.wikimedia.org/wiki/File:Bioprinting-three-dimensional-cell-laden-tissue-constructs-with-controllable-degradation-srep24474-s2.ogv
+
+3. Improved Angiogenesis in Response to Localized Delivery of Macrophage-Recruiting Molecules
+   来源：Hsu C, Poché R, Saik J, et al. PLoS ONE
+   授权：CC BY 4.0
+   页面：https://commons.wikimedia.org/wiki/File:Improved-Angiogenesis-in-Response-to-Localized-Delivery-of-Macrophage-Recruiting-Molecules-pone.0131643.s005.ogv
+
+如需在站内直接播放：
+- 下载原始视频并转换为浏览器兼容的 MP4（H.264）或 WebM；
+- 放入 assets/videos/；
+- 在 index.html 中把对应的 img.vid-poster 替换为 video 标签，并把 src 指向本地文件；
+- 保留页面中原有的来源与授权文字。
