@@ -136,7 +136,6 @@ footer ul{margin-left:16px}
 .vid-box{display:none;margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0d1b2a}
 .vid-box.open{display:block}
 .vid-box video{width:100%;display:block;background:#0d1b2a;max-height:340px}
-.vid-poster{width:100%;display:block;background:#0d1b2a;max-height:340px;object-fit:cover}
 .vid-credit{font-size:11px;color:var(--muted);padding:8px 12px;background:var(--soft);line-height:1.6}
 .vid-credit a{color:var(--slate)}
 .vid-refs{margin-top:18px;border-top:1px dashed var(--line);padding-top:16px;display:grid;gap:10px}
@@ -220,11 +219,13 @@ footer ul{margin-left:16px}
         <li>数学做底层计算，力学做结构与受力，材料化学提供材料与界面，临床锚定需求与证据，AI 辅助建模与监测，艺术设计把握形态与人本温度。</li>
       </ul>
       <div class="qa-img"><img src="assets/math.jpg" alt="数值仿真与有限元概念渲染"></div>
-      <button type="button" class="vid-chip" data-target="vid-bio"><span class="dot"></span>查看：3D 生物打印组织构造</button>
+      <button type="button" class="vid-chip" data-target="vid-bio"><span class="dot"></span>观看：3D 打印制造场景</button>
       <div class="vid-box" id="vid-bio">
-        <!-- 原始视频：Wikimedia Commons；如需视频，可将本图替换为 video 标签并指向本地 mp4 -->
-        <img class="vid-poster" src="assets/videos/poster-bioprint.jpg" alt="3D 生物打印组织构造教学海报" loading="lazy">
-        <div class="vid-credit">素材：Wu Z, Su X, Xu Y, et al. Bioprinting three-dimensional cell-laden tissue constructs with controllable degradation. <em>Scientific Reports</em>；Wikimedia Commons，CC BY 4.0；当前展示教学海报，原始视频见下方链接。<a href="https://commons.wikimedia.org/wiki/File:Bioprinting-three-dimensional-cell-laden-tissue-constructs-with-controllable-degradation-srep24474-s2.ogv" target="_blank" rel="noopener">原始视频 ↗</a></div>
+        <video controls muted preload="none" playsinline poster="assets/videos/poster-bioprint.jpg">
+          <source src="assets/videos/bioprint.mp4" type="video/mp4">
+          您的浏览器不支持视频播放。
+        </video>
+        <div class="vid-credit">素材：Mixkit，<em>Scientists with 3D printing object</em>，Mixkit Free License；实验室 3D 打印场景，用于制造流程教学示意，并非原始论文实验视频。<a href="https://mixkit.co/free-stock-video/scientists-with-3d-printing-object-23614/" target="_blank" rel="noopener">素材来源 ↗</a></div>
       </div>
     </article>
   </div>
@@ -280,10 +281,13 @@ footer ul{margin-left:16px}
       <div class="trl">TRL 4–5 · 临床前/研究</div>
       <p>电纺 PCL/丝素/胶原层提供纤维取向、爆破强度与可缝合性；抗凝表面叠加内皮细胞单层重建血流界面。</p>
       <div class="gap-line">卡点：小口径移植物易形成血栓与内膜增生；提高强度又可能牺牲顺应性、改变血流剪切。</div>
-      <button type="button" class="vid-chip" data-target="vid-vas"><span class="dot"></span>查看：血管新生显微影像</button>
+      <button type="button" class="vid-chip" data-target="vid-vas"><span class="dot"></span>观看：血流与血细胞动画</button>
       <div class="vid-box" id="vid-vas">
-        <img class="vid-poster" src="assets/videos/poster-angiogenesis.jpg" alt="血管新生显微影像教学海报" loading="lazy">
-        <div class="vid-credit">素材：Hsu C, Poché R, Saik J, et al. Improved Angiogenesis in Response to Localized Delivery of Macrophage-Recruiting Molecules. <em>PLoS ONE</em>；Wikimedia Commons，CC BY 4.0。<a href="https://commons.wikimedia.org/wiki/File:Improved-Angiogenesis-in-Response-to-Localized-Delivery-of-Macrophage-Recruiting-Molecules-pone.0131643.s005.ogv" target="_blank" rel="noopener">原始视频 ↗</a></div>
+        <video controls muted preload="none" playsinline poster="assets/videos/poster-angiogenesis.jpg">
+          <source src="assets/videos/angiogenesis.mp4" type="video/mp4">
+          您的浏览器不支持视频播放。
+        </video>
+        <div class="vid-credit">素材：Mixkit，<em>Platelets and red blood cells in the blood stream</em>，Mixkit Free License；血流与血细胞动画，用于血管界面教学示意。<a href="https://mixkit.co/free-stock-video/platelets-and-red-blood-cells-in-the-blood-stream-31563/" target="_blank" rel="noopener">素材来源 ↗</a></div>
       </div>
       <div class="refs">参考：[9]</div>
     </article>
@@ -340,10 +344,13 @@ footer ul{margin-left:16px}
       <div class="trl">TRL 9 · 临床产品</div>
       <p>全磁悬浮转子无接触悬浮、高速旋转，替代衰竭左心室泵血；零机械摩擦降低溶血与血栓，泵体约 90g，2 年无事件生存率 86%。</p>
       <div class="gap-line">卡点：长期植入后的感染、出血、抗凝管理与设备更换；定位为桥接移植或长期替代。</div>
-      <button type="button" class="vid-chip" data-target="vid-heart"><span class="dot"></span>查看：心脏结构与泵血动画</button>
+      <button type="button" class="vid-chip" data-target="vid-heart"><span class="dot"></span>观看：心电监护与心脏功能</button>
       <div class="vid-box" id="vid-heart">
-        <img class="vid-poster" src="assets/videos/poster-heart.jpg" alt="心脏结构与泵血教学海报" loading="lazy">
-        <div class="vid-credit">素材：U.S. National Heart, Lung, and Blood Institute（NHLBI），Heart attack animation；Wikimedia Commons，Public Domain；当前展示教学海报，原始视频见下方链接。<a href="https://commons.wikimedia.org/wiki/File:Heart_attack_animation.ogv" target="_blank" rel="noopener">原始视频 ↗</a></div>
+        <video controls muted preload="none" playsinline poster="assets/videos/poster-heart.jpg">
+          <source src="assets/videos/heart.mp4" type="video/mp4">
+          您的浏览器不支持视频播放。
+        </video>
+        <div class="vid-credit">素材：Mixkit，<em>Heartbeat on a monitor</em>，Mixkit Free License；心电监护场景，用于心脏功能教学示意。<a href="https://mixkit.co/free-stock-video/heartbeat-on-a-monitor-49226/" target="_blank" rel="noopener">素材来源 ↗</a></div>
       </div>
       <div class="refs">课程临床案例</div>
     </article>
@@ -604,10 +611,10 @@ footer ul{margin-left:16px}
     <li><span class="ref-no">14</span><p>Uygun BE, Soto-Gutierrez A, Yagi H, et al. Organ reengineering through development of a transplantable recellularized liver graft using decellularized liver matrix. <em>Nature Medicine</em>. 2010;16(7):814–820. <a href="https://doi.org/10.1038/nm.2170" target="_blank" rel="noopener">DOI ↗</a></p></li>
   </ol>
   <div class="vid-refs">
-    <div class="vid-ref"><b>站内可视化素材来源与授权（教学海报）</b></div>
-    <div class="vid-ref">V1 · 心脏结构与泵血动画：U.S. NHLBI，Heart attack animation，Wikimedia Commons，Public Domain；站点内以 10 秒教学海报呈现。<a href="https://commons.wikimedia.org/wiki/File:Heart_attack_animation.ogv" target="_blank" rel="noopener">原始视频 ↗</a></div>
-    <div class="vid-ref">V2 · 3D 生物打印组织构造：Wu Z, Su X, Xu Y, Kong B, Sun W, Mi S. <em>Scientific Reports</em>；Wikimedia Commons，CC BY 4.0；站点内以 12 秒教学海报呈现。<a href="https://commons.wikimedia.org/wiki/File:Bioprinting-three-dimensional-cell-laden-tissue-constructs-with-controllable-degradation-srep24474-s2.ogv" target="_blank" rel="noopener">原始视频 ↗</a></div>
-    <div class="vid-ref">V3 · 血管新生显微影像：Hsu C, Poché R, Saik J, et al. <em>PLoS ONE</em>；Wikimedia Commons，CC BY 4.0；站点内以教学海报呈现。<a href="https://commons.wikimedia.org/wiki/File:Improved-Angiogenesis-in-Response-to-Localized-Delivery-of-Macrophage-Recruiting-Molecules-pone.0131643.s005.ogv" target="_blank" rel="noopener">原始视频 ↗</a></div>
+    <div class="vid-ref"><b>站内可视化视频来源与授权</b></div>
+    <div class="vid-ref">V1 · 3D 打印制造场景：Mixkit，<em>Scientists with 3D printing object</em>，Mixkit Free License；用于制造流程教学示意。<a href="https://mixkit.co/free-stock-video/scientists-with-3d-printing-object-23614/" target="_blank" rel="noopener">素材来源 ↗</a></div>
+    <div class="vid-ref">V2 · 血流与血细胞动画：Mixkit，<em>Platelets and red blood cells in the blood stream</em>，Mixkit Free License；用于血管界面教学示意。<a href="https://mixkit.co/free-stock-video/platelets-and-red-blood-cells-in-the-blood-stream-31563/" target="_blank" rel="noopener">素材来源 ↗</a></div>
+    <div class="vid-ref">V3 · 心电监护场景：Mixkit，<em>Heartbeat on a monitor</em>，Mixkit Free License；用于心脏功能教学示意。<a href="https://mixkit.co/free-stock-video/heartbeat-on-a-monitor-49226/" target="_blank" rel="noopener">素材来源 ↗</a></div>
   </div>
 </section>
 
@@ -622,7 +629,7 @@ footer ul{margin-left:16px}
       <ul>
         <li>站内检索覆盖谱系、历程、卡点与角色视角词条。</li>
         <li>配图为程序生成的概念示意，非真实实验或临床图像。</li>
-        <li>站内可视化内容以教学海报呈现，原始视频链接与授权见参考文献页末；如需本地播放可替换为 mp4。</li>
+        <li>站内视频来自 Mixkit，采用其免费使用许可；视频均为教学示意，并非原始论文实验影像。</li>
         <li>本站仅用于课程学习与展示，不构成医疗建议。</li>
       </ul>
     </div>
@@ -721,7 +728,7 @@ footer ul{margin-left:16px}
     });
   });
 
-  // 可视化素材：点击按钮展开教学海报，再次点击收起
+  // 可视化视频：点击按钮展开并播放，再次点击收起
   $$(".vid-chip").forEach(function(chip){
     chip.addEventListener("click", function(){
       var box = document.getElementById(chip.dataset.target);
